@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: homerush-web
-          image: ganeshd18/java-web-app:1.0.1
+          image: ganeshd18/java-web-app:1.0.2
           ports:
             - containerPort: 80
           resources:
